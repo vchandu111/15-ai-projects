@@ -1,4 +1,4 @@
-# AI Projects - Complete Implementation Guides
+# AI Projects - Complete 15 Projects Implementation Guides
 
 Welcome! This folder contains detailed, beginner-to-advanced implementation guides for AI projects across four levels of complexity.
 
